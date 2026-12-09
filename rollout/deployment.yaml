@@ -18,7 +18,7 @@ spec:
         image: hashicorp/http-echo
         args:
           - "-listen=:80"
-          - "-text=VERSIONE 1.0"
+          - "-text=VERSIONE 2.0"
         ports:
           - containerPort: 80
   strategy:
