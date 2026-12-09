@@ -18,7 +18,7 @@ spec:
         image: hashicorp/http-echo
         args:
           - "-listen=:80"
-          - "-text=TEST APP ARGOCD"
+          - "-text=TEST APP ARGOCD LIVE"
         ports:
           - containerPort: 80
 ---
