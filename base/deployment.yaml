@@ -18,9 +18,12 @@ spec:
         image: hashicorp/http-echo
         args:
           - "-listen=:80"
-          - "-text=TEST APP ARGOCD LIVE"
+          - "-text=$(MESSAGE)"
         ports:
           - containerPort: 80
+        envFrom:
+          - configMapRef:
+            name: app-config
 ---
 apiVersion: v1
 kind: Service
